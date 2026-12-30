@@ -1,5 +1,16 @@
 {
   "example": {
     "title": "QA Playground · Free Playwright Practice Exercises"
+  },
+  "radio_buttons": {
+    "enabled": [
+      "Chrome",
+      "Firefox",
+      "Safari"
+    ],
+    "disabled": [
+      "Internet Explorer"
+    ],
+    "default_selection": "none"
   }
 }
