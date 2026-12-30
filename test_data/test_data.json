@@ -12,5 +12,93 @@
       "Internet Explorer"
     ],
     "default_selection": "none"
+  },
+  "buttons": {
+    "click_results": {
+      "Click me": "Button clicked",
+      "Primary action": "Primary button clicked"
+    },
+    "double_click": {
+      "result": "Double click detected"
+    },
+    "right_click": {
+      "result": "Right click detected"
+    }
+  },
+  "inputs": {
+    "default_state": {
+      "username": "",
+      "username_result": "",
+      "email_result": "N/A",
+      "password_result": "N/A",
+      "number_result": "N/A",
+      "date_result": "N/A",
+      "range": "50"
+    },
+    "valid_values": {
+      "username": "Maya QA",
+      "email": "qa@example.com",
+      "password": "QA-pass-123",
+      "number": "42",
+      "date": "2026-12-30"
+    },
+    "valid_results": {
+      "password": "••••••••",
+      "range": "100"
+    },
+    "invalid_email": "not-an-email",
+    "out_of_range_numbers": [
+      {
+        "value": "-1",
+        "validity_property": "rangeUnderflow"
+      },
+      {
+        "value": "101",
+        "validity_property": "rangeOverflow"
+      }
+    ]
+  },
+  "checkboxes": {
+    "unchecked": "unchecked",
+    "checked": "checked"
+  },
+  "dropdowns": {
+    "none": "none",
+    "initial_country_option": "Select country",
+    "countries": [
+      "Poland",
+      "Germany",
+      "United Kingdom",
+      "United States"
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "German",
+      "Spanish"
+    ],
+    "selected_languages": [
+      "English",
+      "German"
+    ],
+    "shirt_sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "initial_shirt_size": "Choose a size"
+  },
+  "hover": {
+    "inactive": "inactive",
+    "active": "active",
+    "target_default_text": "Hover over me",
+    "target_hover_text": "You are hovering!",
+    "menu_default": "none",
+    "menu_options": [
+      "Option 1",
+      "Option 2",
+      "Option 3"
+    ],
+    "tooltip": "Free shipping on orders over 200 PLN"
   }
 }
